@@ -32,7 +32,8 @@
 ## 判定工具包
 
 `dualaxis` v1.0.0（GitHub: https://github.com/inewme/dualaxis-package ，
-Zenodo DOI: 待回填）——锁定协议参考实现；kernel 内评分/判定逻辑与其逐位一致。
+concept DOI: `10.5281/zenodo.25146273`）——锁定协议参考实现；kernel 内评分/判定
+逻辑与其逐位一致。本胶囊自身 concept DOI: `10.5281/zenodo.25146275`。
 
 ## 结果核验
 

@@ -1,5 +1,7 @@
 # sensitivity-supplement
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25146275.svg)](https://doi.org/10.5281/zenodo.25146275)
+
 论文修订复现胶囊：SVZ / F3 / F5 各 Kaggle kernel 源码 + manifest（图表↔脚本↔
 GEO accession↔kernel URL 映射）。
 

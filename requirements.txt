@@ -1,6 +1,6 @@
 # reproduction capsule environment
 # dualaxis pinned to the released version (GitHub tag v1.0.0)
-# Zenodo DOI (10.5281/zenodo.XXXXXXX) -- backfilled at v1.0.0 release
+# concept DOI: 10.5281/zenodo.25146273 | v1.0.0 version DOI: 10.5281/zenodo.25146274
 dualaxis @ git+https://github.com/inewme/dualaxis-package.git@v1.0.0
 
 # kernel environment (verified combo; pyaging 0.6.4 breaks with numpy>=2.1)
