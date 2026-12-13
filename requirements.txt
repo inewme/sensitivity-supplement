@@ -1,0 +1,16 @@
+# reproduction capsule environment
+# dualaxis pinned to the released version (GitHub tag v1.0.0)
+# Zenodo DOI (10.5281/zenodo.XXXXXXX) -- backfilled at v1.0.0 release
+dualaxis @ git+https://github.com/inewme/dualaxis-package.git@v1.0.0
+
+# kernel environment (verified combo; pyaging 0.6.4 breaks with numpy>=2.1)
+numpy==2.0.2
+pyaging==0.6.4
+pandas>=2.2
+scipy>=1.11
+matplotlib>=3.8
+
+# per-kernel extras (imported inside specific kernels)
+methylprep        # f5_gse182991: IDAT -> beta (EPIC, noob)
+pyliftover        # f5_gse89275: mm10->mm9 coordinate liftover
+mygene            # f3_gse131754: Ensembl->symbol mapping
